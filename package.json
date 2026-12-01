@@ -41,7 +41,7 @@
     "docs:media": "node tools/docs-media.js"
   },
   "dependencies": {
-    "lgtv2": "^2.1.0"
+    "lgtv2": "^2.1.1"
   },
   "devDependencies": {
     "@webos-tools/cli": "^3.2.6",
